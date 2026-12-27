@@ -2,6 +2,8 @@
 
 # CourseCorrect (FS25_CourseCorrect)
 
+[![Downloads, newest release, stars and license](https://chrisdfennell.github.io/img/badges/repo/FS25_CourseCorrect.svg)](https://github.com/chrisdfennell/FS25_CourseCorrect/releases)
+
 A field-work helper for Farming Simulator 25: it plans a course for the field you are on (headlands, rows, turns)
 and a hired helper drives it. Built from scratch as a modern, easier replacement for Courseplay, and made to work
 with AutoDrive out of the box.
